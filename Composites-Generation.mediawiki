@@ -85,14 +85,13 @@ This snippet, while inserted into a POM file of an artifact for which modified c
 
 Please note that these two parameters can be used independently: for a given artefact only one of them as well as both can be used. It should also be noted, that this feature does not have any impact on tests carried out by the integration test framework. In itests, all bundles located in artifact-test.composite are always started.
 
-
 == FAQ ==
 
 === How to disable uaal-maven-plugin ===
-
 Q: When uaal-maven-plugin is enabled in some parent pom of given artifact A then how can I disable it only for artifact A.
 
 A: You have to put the following snippet in artifact's A pom file:
+
 <pre>
 <build>
     <plugins>
@@ -133,6 +132,7 @@ A: You have to put the following snippet in artifact's A pom file:
 Q: Can uaal-maven-plugin handle a maven dependency of type '''bundle'''?
 
 A: No currently it is not supported. If You are enabling uaal-maven-plugin for artifact A which depends on some other artifacts for which uaal-maven-plugin was not configured, then both artifact A and all its direct and transitive dependencies cannot have a single dependency of '''bundle''' type. Simply the '''bundle''' type has to be removed from all dependencies. They will be then simply regular '''jar''' dependencies which is what uaal-maven-plugin expects. If the '''bundle''' type is left at some dependency then an error with a message similar to the following one will occur:
+
 <pre>
 java.lang.IllegalStateException: versionsByArtifactId already contains artifact GROUP_ID:ARTIFACT_ID
 with the following version null and now version GROUP_ID:ARTIFACT_ID:VERSION is supposed to be added
