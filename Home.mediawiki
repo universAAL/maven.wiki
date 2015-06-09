@@ -1,1 +1,8 @@
-Welcome to the maven wiki!
+== Software project management with Maven ==
+
+This page contains information about maven plugin used/developed in universAAL:
+
+* [[Composites Generation|Usage of uaal-maven-plugin to create Composites]]
+* [[Maven Tricks|Instructions to disable local testing phase during install goal]]
+* [[Using Archetypes|Instructions to use Maven Archetypes (templates)]]
+* [[Directives| Directives for universAAL code Development]]
