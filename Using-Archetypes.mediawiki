@@ -23,7 +23,7 @@ Once the archetype is selected click next, and fill in the last required informa
 [[https://raw.githubusercontent.com/wiki/universAAL/platform/Archetype_definition.png|400px|thumb|center|Fill in your new porject's information]]
 
 ===available Archetypes in uAAL===
-{| align="center" border="1" cellspacing="0" cellpadding="5
+{|
 !GroupID
 !ArtifactID
 !Latest Version
@@ -64,7 +64,6 @@ Once the archetype is selected click next, and fill in the last required informa
 |defaultBasedLAF-archetype
 |1.2.0
 |Create a look and feel for the Swing GUI handler based on the default one
-|-
 |}
 
 ==Creating Archetypes for others to use==
