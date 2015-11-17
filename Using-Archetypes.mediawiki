@@ -30,19 +30,19 @@ Once the archetype is selected click next, and fill in the last required informa
 |-
 |org.universAAL.samples
 |karaf.feature-archetype
-| template for MW 2.0.0 + based Karaf Feature provision
+| template for Karaf Feature provision
 |-
 |org.universAAL.samples
 |module.generic-archetype
-| template for MW 2.0.0 + based container independent module (same style as ontologies) 
+| template for container independent module (same style as ontologies) 
 |-
 |org.universAAL.samples
 |module.osgi-archetype
-| template for MW 2.0.0 + based OSGi module (new empty.proyect-archetype)
+| template for OSGi module
 |-
 |org.universAAL.runners
 |pax.runner-archetype
-| template for MW 2.0.0 + based OSGi Pax runner Felix execution (new template-archetype)
+| template for OSGi Pax runner Felix execution
 |-
 |-
 |org.universAAL.ui.gui.swing
