@@ -1,4 +1,4 @@
-==Creating a new project based on an existing Archetype==
+=Creating a new project based on an existing Archetype using Eclipse=
 When creating a new project it is always a good idea to start with a template, this way the start of the actual developing of the project is not in square 1. Maven realizes this, and one of the countless functionalities it offers is precisely this, a mechanism to provide templates for new projects, these templates are called Archetypes.
 
 The Maven plugin for ecplise also give a fast and easy way to obtain these archetypes and start projects in a snap. To create a new project from an archetype click on File->New->Project... just as you'll do to create any other project.
@@ -22,7 +22,25 @@ The archetype catalog has a filtering mechanism which is pretty useful to quickl
 Once the archetype is selected click next, and fill in the last required information. This is the groupID, artifactID, version that your new project should have. Also there is the posibillity to specify the main package's name and other archetype properties. Click on finish and you are ready to go.
 [[https://raw.githubusercontent.com/wiki/universAAL/maven/Archetype_definition.png|400px|thumb|center|Fill in your new porject's information]]
 
-===available Archetypes in uAAL===
+
+=Creating a new project based on an existing Archetype using Maven=
+The same can be achieved through maven commands.
+First download the archetype to your local repository, and update local catalog:
+ 
+  mvn dependency:get archetype:crawl -DartifactId=... -DgroupId=... -Dversion=... 
+
+Completing groupID, artifactID and the version for the archetype you want to use.
+If the previous command can not locate the archetype add the following parameter:
+  -DremoteRepositories=uaal::default::http://depot.universaal.org/maven-repo/releases/,uaal-snapshot::default::http://depot.universaal.org/maven-repo/snapshots/,uaal-p1::default::http://nexus.lst.tfo.upm.es/content/groups/public/
+
+Then every time you need to generate a proyect just instantiate it with:
+
+  mvn archetype:generate -DarchetypeArtifactId=... -DarchetypeGroupId=... -DarchetypeVersion=...
+
+Completing groupID, artifactID and the version for the archetype you want to use.
+If you preffer an interactive selector, remove the ''-D'' parameters. 
+
+=available Archetypes in uAAL=
 {|
 !GroupID
 !ArtifactID
@@ -50,7 +68,7 @@ Once the archetype is selected click next, and fill in the last required informa
 |Create a look and feel for the Swing GUI handler based on the default one
 |}
 
-==Creating Archetypes for others to use==
+=Creating Archetypes for others to use=
 This section is based on the information found on the official [http://maven.apache.org/archetype/maven-archetype-plugin/advanced-usage.html|maven archetype plugin web page].
 
 To create and publish your archetype (template) follow these simple steps:
